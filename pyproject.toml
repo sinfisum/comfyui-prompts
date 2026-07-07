@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-prompter"
+description = "save and load prompts"
+version = "1.0.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/sinfisum/comfyui-prompter"
+#  Used by Comfy Registry https://registry.comfy.org
+
+[tool.comfy]
+PublisherId = "infisum"
+DisplayName = "ComfyUI-prompter"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
